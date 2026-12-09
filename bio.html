@@ -16,7 +16,8 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body class="site-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -34,28 +35,13 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <div class="profile-intro">
-          <figure class="profile-figure">
-            <img
-              class="profile-photo"
-              src="/academic_homepage/assets/profile.jpg"
-              width="400"
-              height="500"
-              alt="Dan Vilenchik"
-              decoding="async"
-            />
-          </figure>
-          <div class="profile-intro__text">
-            <h1>Bio</h1>
-            <p class="lead">
-              Download the full
-              <a href="assets/Academic_CV_Vilenchik.pdf">curriculum vitae (PDF)</a> for appointments,
-              grants, service, and publications.
-            </p>
-          </div>
-        </div>
+    <main id="main-content" class="interior-main">
+      <header class="tab-intro tab-intro--bio" aria-labelledby="page-heading">
+        <div><p class="theme-kicker">Background &amp; appointments</p><h1 id="page-heading">Bio</h1><p>Education, appointments, honors, and service. See my CV for the full record.</p></div>
+        <div class="tab-art"><img class="tab-portrait" src="assets/profile.jpg" width="400" height="500" alt="Dan Vilenchik" decoding="async" /></div>
+      </header>
+      <article class="card tab-content">
+        <p><a class="btn btn--ghost" href="assets/Academic_CV_Vilenchik.pdf">Download CV (PDF)</a></p>
 
         <h2>Education</h2>
         <ul class="course-list">
@@ -119,7 +105,7 @@
             October 1879). The book is part of the
             <a href="https://www.hebrewbooks.org/">HebrewBooks.org</a> digitization project; the scan
             is catalogued as
-            <a href="/academic_homepage/assets/Hebrewbooks_org_8047.pdf"
+            <a href="assets/Hebrewbooks_org_8047.pdf"
               ><code>Hebrewbooks_org_8047.pdf</code></a
             >
             (<a href="https://www.hebrewbooks.org/8047">HebrewBooks.org record</a>).
