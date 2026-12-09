@@ -17,14 +17,12 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,600;0,8..60,700;1,8..60,400&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="preload"
-      as="image"
-      href="/academic_homepage/assets/profile.jpg"
-    />
+    <link rel="preload" as="image" href="assets/profile.jpg" />
     <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/home.css" />
   </head>
-  <body>
+  <body class="home-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -42,90 +40,76 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <div class="profile-intro">
-          <figure class="profile-figure">
-            <img
-              class="profile-photo"
-              src="/academic_homepage/assets/profile.jpg"
-              width="280"
-              height="350"
-              alt="Dan Vilenchik"
-              fetchpriority="high"
-              decoding="async"
-            />
-          </figure>
-          <div class="profile-intro__text">
-            <h1>Welcome</h1>
-            <p class="lead">
-              I am a faculty member in the
-              <a href="https://www.bgu.ac.il/u/faculties/engineering/departments/school-of-electrical-and-computer-engineering/"
-                >School of Electrical and Computer Engineering</a
-              >
-              at Ben-Gurion University, affiliated with the
-              <a href="https://www.bgu.ac.il/u/faculties/engineering/departments/school-of-electrical-and-computer-engineering/research-members-ai/">Machine Learning group</a>. My research spans
-              theoretical and empirical machine learning, computational statistics, and optimization.
-            </p>
+    <main id="main-content" class="home-main">
+      <section class="home-hero card" aria-labelledby="home-heading">
+        <div>
+          <p class="home-kicker">Machine learning &amp; statistical inference</p>
+          <h1 id="home-heading">Finding structure in complex data</h1>
+          <p class="lead">My lab at Ben-Gurion University develops interpretable machine-learning methods for high-dimensional data, online behavior, and digital health.</p>
+          <div class="btn-row home-actions">
+            <a class="btn btn--primary" href="#selected-research">Selected research</a>
+            <a class="btn btn--ghost" href="assets/Academic_CV_Vilenchik.pdf">CV (PDF)</a>
+            <a class="btn btn--ghost" href="#join">Join the lab</a>
           </div>
         </div>
-        <dl class="contact-grid">
-          <dt>Email</dt>
-          <dd><a href="mailto:vilenchi@bgu.ac.il">vilenchi@bgu.ac.il</a></dd>
-          <dt>Office</dt>
-          <dd>Alon Building (37), room 415</dd>
-          <dt>Phone</dt>
-          <dd><a href="tel:+97286428067">+972-8-6428067</a></dd>
-          <dt class="contact-grid__profiles-label">Profiles</dt>
-          <dd class="contact-profile-icons contact-grid__profiles-dd">
-            <a
-              href="https://orcid.org/0000-0002-3895-688X"
-              class="contact-profile-icons__link"
-              aria-label="ORCID: 0000-0002-3895-688X"
-            >
-              <img
-                class="contact-profile-icons__img contact-profile-icons__img--orcid"
-                src="assets/ORCID_logo.svg.png"
-                alt=""
-                width="960"
-                height="327"
-                decoding="async"
-              />
-            </a>
-            <a
-              href="https://www.linkedin.com/in/dan-vilenchik-74b92b265/"
-              class="contact-profile-icons__link"
-              aria-label="LinkedIn profile"
-            >
-              <img
-                class="contact-profile-icons__img contact-profile-icons__img--linkedin"
-                src="assets/LinkedIn-Logo.wine.svg"
-                alt=""
-                width="1200"
-                height="800"
-                decoding="async"
-              />
-            </a>
-          </dd>
-        </dl>
-        <div class="btn-row">
-          <a class="btn btn--primary" href="assets/Academic_CV_Vilenchik.pdf">Download CV (PDF)</a>
-        </div>
+        <img class="home-portrait" src="assets/profile.jpg" width="280" height="350" alt="Dan Vilenchik" fetchpriority="high" decoding="async" />
+      </section>
 
-        <section class="family-history" aria-labelledby="family-heading-home">
-          <h2 id="family-heading-home">Family history</h2>
-          <p>
-            A publication of my great-great-grandfather Yaakov Vilenchik (Be’er Yaakov, Vilnius,
-            October 1879). The book is part of the
-            <a href="https://www.hebrewbooks.org/">HebrewBooks.org</a> digitization project; the scan
-            is catalogued as
-            <a href="/academic_homepage/assets/Hebrewbooks_org_8047.pdf"
-              ><code>Hebrewbooks_org_8047.pdf</code></a
-            >
-            (<a href="https://www.hebrewbooks.org/8047">HebrewBooks.org record</a>).
-          </p>
-        </section>
-      </article>
+      <section id="selected-research" class="home-research" aria-labelledby="research-heading">
+        <div class="home-section-head">
+          <h2 id="research-heading">Selected research</h2>
+          <a href="projects.html">All research themes</a>
+        </div>
+        <div class="research-grid">
+          <article class="research-tile">
+            <div class="research-art research-art--graph" aria-hidden="true"><svg viewBox="0 0 200 88" fill="none" focusable="false"><circle cx="51" cy="45" r="5"/><circle cx="79" cy="20" r="5"/><circle cx="111" cy="38" r="6"/><circle cx="89" cy="67" r="5"/><circle cx="144" cy="17" r="4"/><circle cx="149" cy="62" r="4"/><path d="M51 45 79 20 111 38 89 67 51 45 111 38 144 17m-55 50 60-5-38-24"/></svg></div>
+            <div class="research-tile__body">
+              <p class="home-kicker">Algorithms &amp; graphs</p>
+              <h3>What do GNNs learn when solving hard problems?</h3>
+              <p>We study the structure that graph neural networks learn when tackling Max-Clique and sparse PCA.</p>
+              <a href="https://ojs.aaai.org/index.php/AAAI/article/view/39734">AAAI 2026 · Oral <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="research-tile">
+            <div class="research-art research-art--features" aria-hidden="true"><svg viewBox="0 0 200 88" fill="none" focusable="false"><path d="M48 70V15m0 55h109M67 58h10v-9H67zm19 0h10V36H86zm19 0h10V24h-10zm19 0h10V43h-10zm19 0h10V31h-10z"/><path class="selected-mark" d="M108 17l3 3 7-7m28 11 3 3 7-7"/></svg></div>
+            <div class="research-tile__body">
+              <p class="home-kicker">High-dimensional learning</p>
+              <h3>When is feature selection actually hard?</h3>
+              <p>We ask which datasets genuinely challenge feature selectors and how to build more informative benchmarks.</p>
+              <a href="https://doi.org/10.1016/j.knosys.2025.115022">Knowledge-Based Systems · 2026 <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="research-tile">
+            <div class="research-art research-art--voice" aria-hidden="true"><svg viewBox="0 0 200 88" fill="none" focusable="false"><path d="M35 45h17l7-14 8 28 9-38 8 49 8-33 7 8h16l7-12 7 23 6-15 6 4h25"/></svg></div>
+            <div class="research-tile__body">
+              <p class="home-kicker">Digital health</p>
+              <h3>Can voice help screen for depression?</h3>
+              <p>We study how the way speech is collected affects voice-based depression screening.</p>
+              <a href="https://pubmed.ncbi.nlm.nih.gov/40444180/">Depression &amp; Anxiety · 2025 <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="join" class="home-join card" aria-labelledby="join-heading">
+        <div>
+          <p class="home-kicker">Graduate research at BGU</p>
+          <h2 id="join-heading">Join the lab</h2>
+          <p>Interested in MSc or PhD research? Email me a short note about your background and the research question you’d like to explore, along with your CV.</p>
+        </div>
+        <div class="home-join__links">
+          <a class="btn btn--primary" href="mailto:vilenchi@bgu.ac.il?subject=Graduate%20research%20inquiry">Email Dan</a>
+          <a href="lab.html">Meet the lab</a>
+        </div>
+      </section>
+      <div class="home-contact" aria-label="Contact and academic profiles">
+        <a href="mailto:vilenchi@bgu.ac.il">vilenchi@bgu.ac.il</a>
+        <span>Alon Building (37), room 415</span>
+        <a href="tel:+97286428067">+972-8-6428067</a>
+        <a href="https://orcid.org/0000-0002-3895-688X">ORCID</a>
+        <a href="https://www.linkedin.com/in/dan-vilenchik-74b92b265/">LinkedIn</a>
+        <a href="bio.html#family-heading">Family history</a>
+      </div>
     </main>
     <footer class="site-footer">
       <p>
