@@ -16,7 +16,8 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body class="site-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -34,9 +35,12 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <h1>🎓 Teaching</h1>
+    <main id="main-content" class="interior-main">
+      <header class="tab-intro tab-intro--teaching" aria-labelledby="page-heading">
+        <div><p class="theme-kicker">Courses at BGU</p><h1 id="page-heading">Teaching</h1><p>I teach computer science, statistical learning, and causal inference, with an emphasis on helping students connect the ideas.</p></div>
+        <div class="tab-art"><svg viewBox="0 0 240 110" fill="none" aria-hidden="true" focusable="false"><path d="M44 79h148M60 78V54h26v24m21 0V39h26v39m21 0V22h26v56M61 48l52-23 49-14" /></svg></div>
+      </header>
+      <article class="card tab-content">
         <p class="lead">
           Teaching, to me, is the art of making what feels obvious to the expert become clear and engaging to someone encountering it for the first time. 
           Inspired by Bertrand Russell’s book "On Education", with its emphasis on curiosity, engagement, and independent thought, 
