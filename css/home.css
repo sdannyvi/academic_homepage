@@ -1,12 +1,4 @@
-/* Scoped to the homepage; internal pages use the existing shared styles. */
-.home-page { --max: 1112px; --ink: #15313a; --muted: #405865; --brand: #164d5d; --brand-light: #15627b; --bg: #f2f6f5; background-image: none; }
-.home-page .site-header { background: #103c4b; box-shadow: none; }
-.home-page .nav { border: 0; }
-.home-page .nav a { padding-block: .5rem; }
-.home-page a:focus-visible { outline: 3px solid #a8531a; outline-offset: 4px; }
-.home-page .nav a:focus-visible { outline-color: #fff; }
-.home-skip { position: absolute; z-index: 2; padding: .6rem 1rem; background: #fff; transform: translateY(-130%); }
-.home-skip:focus { transform: translateY(0); }
+/* Homepage layout; shared visual styles are defined in style.css. */
 .home-main { padding-top: clamp(1.15rem, 4vw, 2.65rem); }
 .home-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 226px); gap: clamp(1.25rem, 5vw, 4rem); align-items: center; padding: clamp(1.25rem, 4.4vw, 3.25rem); background: linear-gradient(115deg, #fff 56%, #e9f2ef); border-color: #d5e1df; }
 .home-kicker { color: #1c615a; font-size: .75rem; font-weight: 700; letter-spacing: .10em; line-height: 1.4; text-transform: uppercase; margin: 0 0 .65rem; }
