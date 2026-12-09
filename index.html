@@ -21,7 +21,7 @@
     <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/home.css" />
   </head>
-  <body class="home-page">
+  <body class="site-page home-page">
     <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
@@ -44,12 +44,13 @@
       <section class="home-hero card" aria-labelledby="home-heading">
         <div>
           <p class="home-kicker">Machine learning &amp; statistical inference</p>
-          <h1 id="home-heading">Finding structure in complex data</h1>
-          <p class="lead">My lab at Ben-Gurion University develops interpretable machine-learning methods for high-dimensional data, online behavior, and digital health.</p>
+          <h1 id="home-heading">AI for problems that matter</h1>
+          <p class="lead">At Ben-Gurion University, my lab develops interpretable AI to understand online behavior, build more reliable models from high-dimensional data, and improve voice-based mental health screening.</p>
           <div class="btn-row home-actions">
             <a class="btn btn--primary" href="#selected-research">Selected research</a>
             <a class="btn btn--ghost" href="assets/Academic_CV_Vilenchik.pdf">CV (PDF)</a>
             <a class="btn btn--ghost" href="#join">Join the lab</a>
+            <a class="btn btn--ghost" href="#contact">Contact</a>
           </div>
         </div>
         <img class="home-portrait" src="assets/profile.jpg" width="280" height="350" alt="Dan Vilenchik" fetchpriority="high" decoding="async" />
@@ -111,14 +112,27 @@
           <a href="lab.html">Meet the lab</a>
         </div>
       </section>
-      <div class="home-contact" aria-label="Contact and academic profiles">
-        <a href="mailto:vilenchi@bgu.ac.il">vilenchi@bgu.ac.il</a>
-        <span>Alon Building (37), room 415</span>
-        <a href="tel:+97286428067">+972-8-6428067</a>
-        <a href="https://orcid.org/0000-0002-3895-688X">ORCID</a>
-        <a href="https://www.linkedin.com/in/dan-vilenchik-74b92b265/">LinkedIn</a>
-        <a href="bio.html#family-heading">Family history</a>
-      </div>
+      <section id="contact" class="card contact-card" aria-labelledby="contact-heading">
+        <div>
+          <p class="theme-kicker">Ben-Gurion University of the Negev</p>
+          <h2 id="contact-heading">Contact &amp; profiles</h2>
+          <dl class="home-contact-details">
+            <dt>Email</dt><dd><a href="mailto:vilenchi@bgu.ac.il">vilenchi@bgu.ac.il</a></dd>
+            <dt>Office</dt><dd>Alon Building (37), room 415, Marcus Campus</dd>
+            <dt>Phone</dt><dd><a href="tel:+97286428067">+972-8-6428067</a></dd>
+          </dl>
+        </div>
+        <div class="home-profile-links" aria-label="Academic and professional profiles">
+          <a href="assets/Academic_CV_Vilenchik.pdf">CV (PDF)</a>
+          <a href="https://cris.bgu.ac.il/en/persons/dan-vilenchik/">BGU research profile</a>
+          <a href="https://orcid.org/0000-0002-3895-688X">ORCID</a>
+          <a href="https://scholar.google.com/scholar?q=Dan+Vilenchik+Ben-Gurion">Google Scholar</a>
+          <a href="https://dblp.org/pid/v/DanVilenchik.html">DBLP</a>
+          <a href="https://github.com/sdannyvi">GitHub</a>
+          <a href="https://www.linkedin.com/in/dan-vilenchik-74b92b265/">LinkedIn</a>
+          <a href="bio.html#family-heading">Family history</a>
+        </div>
+      </section>
     </main>
     <footer class="site-footer">
       <p>
