@@ -16,7 +16,8 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body class="site-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -34,11 +35,14 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <h1>📚 Publications</h1>
+    <main id="main-content" class="interior-main">
+      <header class="tab-intro tab-intro--books" aria-labelledby="page-heading">
+        <div><p class="theme-kicker">Research outputs</p><h1 id="page-heading">Publications</h1><p>Recent papers, proceedings, and preprints. The full bibliography is in my CV.</p></div>
+        <div class="tab-art"><svg viewBox="0 0 240 110" fill="none" aria-hidden="true" focusable="false"><path d="M49 32h63q15 0 15 15v52q0-15-15-15H49zm78 15q0-15 15-15h49v52h-49q-15 0-15 15M65 49h40M65 64h40m39-15h29m-29 15h29" /></svg></div>
+      </header>
+      <article class="card tab-content">
         <p class="lead">
-          Below are publications from the last five years. The full, numbered bibliography is in
+          For the complete bibliography, see my
           <a href="assets/Academic_CV_Vilenchik.pdf">Academic_CV_Vilenchik.pdf</a>.
         </p>
         <div class="btn-row">
