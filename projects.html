@@ -19,7 +19,8 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body class="site-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -37,9 +38,12 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <h1>🔬 Research projects</h1>
+    <main id="main-content" class="interior-main">
+      <header class="tab-intro tab-intro--graph" aria-labelledby="page-heading">
+        <div><p class="theme-kicker">Research</p><h1 id="page-heading">Research projects</h1><p>We develop interpretable methods for finding structure in complex data, from networks and language to feature selection and digital health.</p></div>
+        <div class="tab-art"><svg viewBox="0 0 240 110" fill="none" aria-hidden="true" focusable="false"><path d="M30 60 65 29 105 58 145 29m-80 0 40 29 31 22m9-51 23 42m-138-11 75-2 63 13" /></svg></div>
+      </header>
+      <article class="card tab-content">
         <p> My academic roots lie in {theoretical computer science} ∩ {mathematics}, 
           where I was trained to think about structure, complexity, and rigorous analysis. Since 2014, 
           I have shifted toward data science and machine learning, 
@@ -50,7 +54,7 @@
           they are unified by a common thread: a search for underlying low-dimensional structure in complex systems, and the development of methods that uncover and exploit it.
           </p>
         <section class="project">
-          <h3>1. Modeling human behavior &amp; social systems</h3>
+          <h2>1. Modeling human behavior &amp; social systems</h2>
           <p>
             We develop computational frameworks to understand <strong>structured human behavior</strong> in
             social, digital, and organizational systems. A key concept is
@@ -95,7 +99,7 @@
         </section>
 
         <section class="project">
-          <h3>2. NLP and affective computing</h3>
+          <h2>2. NLP and affective computing</h2>
           <p>
             This research explores how <strong>structure, semantics, and affect interact in language</strong>,
             with an emphasis on interpretable models. The work combines graph-based representations
@@ -122,7 +126,7 @@
         </section>
 
         <section class="project">
-          <h3>3. High-dimensional learning &amp; feature selection</h3>
+          <h2>3. High-dimensional learning &amp; feature selection</h2>
           <p>
             We study how to extract meaningful structure from <strong>high-dimensional data</strong>, focusing
             on sparse representations and feature selection. A key contribution is a dataset hardness
@@ -146,7 +150,7 @@
         </section>
 
         <section class="project">
-          <h3>4. Theory meets machine learning (algorithms &amp; graphs)</h3>
+          <h2>4. Theory meets machine learning (algorithms &amp; graphs)</h2>
           <p>
             This project bridges <strong>theoretical computer science and modern machine learning</strong>,
             focusing on how learning systems solve combinatorial optimization problems. The goal is to uncover the
@@ -170,7 +174,7 @@
         </section>
 
         <section class="project">
-          <h3>5. Voice-based mental health detection</h3>
+          <h2>5. Voice-based mental health detection</h2>
           <p>
             We study whether human voice can serve as a <strong>robust, non-invasive biomarker for mental
             health</strong>, focusing on depression and related conditions. The work combines clinical data
