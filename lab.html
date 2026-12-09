@@ -144,7 +144,8 @@
       }
     </style>
   </head>
-  <body>
+  <body class="site-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -162,9 +163,12 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <h1>🧑‍🔬 People</h1>
+    <main id="main-content" class="interior-main">
+      <header class="tab-intro tab-intro--people" aria-labelledby="page-heading">
+        <div><p class="theme-kicker">Machine learning &amp; statistical inference</p><h1 id="page-heading">People</h1><p>Meet the graduate students and alumni working across machine learning, data science, and interdisciplinary applications.</p></div>
+        <div class="tab-art"><svg viewBox="0 0 240 110" fill="none" aria-hidden="true" focusable="false"><path d="M65 46a13 13 0 1 0 0-.1m50-2a16 16 0 1 0 0-.1m61 2a13 13 0 1 0 0-.1M41 87q3-26 24-26 15 0 21 11m2 16q4-30 27-30t28 30m2-16q7-11 21-11 21 0 24 26" /></svg></div>
+      </header>
+      <article class="card tab-content">
         <div class="lab-intro">
           <p class="lead">
             The lab brings together PhD and MSc students working across machine learning, data science,
