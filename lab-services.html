@@ -19,7 +19,8 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body class="site-page">
+    <a class="home-skip" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="site-header__inner">
         <p class="site-title">Dan Vilenchik</p>
@@ -37,9 +38,12 @@
         </nav>
       </div>
     </header>
-    <main>
-      <article class="card">
-        <h1>📊 Lab Services </h1>
+    <main id="main-content" class="interior-main">
+      <header class="tab-intro tab-intro--services" aria-labelledby="page-heading">
+        <div><p class="theme-kicker">Research support</p><h1 id="page-heading">Lab Services</h1><p>Data analysis and methodological support for research teams, from statistical modeling to applied machine learning.</p></div>
+        <div class="tab-art"><svg viewBox="0 0 240 110" fill="none" aria-hidden="true" focusable="false"><path d="M46 77h147M57 70V36m23 34V49m23 21V24m23 46V42m27-8 12 12 25-25m-36 13 12 12" /></svg></div>
+      </header>
+      <article class="card tab-content">
         <p class="lead">
           Our lab offers comprehensive data analysis services across the full spectrum of modern
           methodologies—from classical statistical analysis and structural equation modeling (SEM) to
